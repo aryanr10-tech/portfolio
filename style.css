@@ -1,0 +1,294 @@
+/* ===========================
+   GLOBAL
+=========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  body {
+    background: #0a0014;
+    color: white;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  /* Neon Glow Defaults */
+  :root {
+    --primary: #c77dff;
+    --secondary: #9d4edd;
+    --light: #e0aaff;
+    --dark-purple: #240046;
+    --bg-gradient: radial-gradient(circle, #3c096c, #0a0014);
+  }
+  
+  /* ===========================
+     NAVBAR
+  =========================== */
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    background: rgba(19, 0, 31, 0.8);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    border-bottom: 1px solid rgba(199, 125, 255, 0.3);
+  }
+  
+  nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+  }
+  
+  nav ul li a {
+    text-decoration: none;
+    color: #e0aaff;
+    transition: 0.3s;
+    font-weight: 500;
+  }
+  
+  nav ul li a:hover {
+    color: var(--primary);
+    text-shadow: 0 0 10px var(--primary);
+  }
+  
+  .logo span {
+    color: var(--primary);
+  }
+  
+  /* ===========================
+     HERO
+  =========================== */
+  .hero {
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: var(--bg-gradient);
+  }
+  
+  .hero-content h1 {
+    font-size: 3.7rem;
+    text-shadow: 0 0 20px #9d4edd;
+  }
+  
+  .hero-content span {
+    color: var(--light);
+    text-shadow: 0 0 15px var(--light);
+  }
+  
+  .hero-btns {
+    margin-top: 25px;
+  }
+  
+  .btn {
+    padding: 12px 28px;
+    background: var(--secondary);
+    color: white;
+    margin: 5px 10px;
+    border-radius: 30px;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.4s;
+    border: 2px solid transparent;
+    font-weight: 500;
+    box-shadow: 0 0 15px rgba(157, 78, 221, 0.4);
+  }
+  
+  .btn:hover {
+    background: var(--primary);
+    box-shadow: 0 0 25px var(--primary);
+    transform: translateY(-5px);
+  }
+  
+  .outline {
+    background: transparent;
+    border: 2px solid var(--secondary);
+  }
+  
+  /* ===========================
+     SECTIONS
+  =========================== */
+  section {
+    padding: 80px 10%;
+    text-align: center;
+  }
+  
+  section h2 {
+    font-size: 2.7rem;
+    margin-bottom: 35px;
+    color: var(--light);
+    text-shadow: 0 0 12px var(--secondary);
+  }
+  
+  /* ===========================
+     CARDS (Skills, Projects, Education)
+  =========================== */
+  .skill-box,
+  .project-card,
+  .edu-card {
+    background: rgba(36, 0, 70, 0.45);
+    padding: 28px;
+    margin: 18px 0;
+    border-radius: 20px;
+    border: 1px solid rgba(157, 78, 221, 0.4);
+    backdrop-filter: blur(6px);
+    transition: 0.5s;
+    box-shadow: 0 0 12px rgba(157, 78, 221, 0.3);
+  }
+  
+  .skill-box:hover,
+  .project-card:hover,
+  .edu-card:hover {
+    transform: scale(1.06) translateY(-5px);
+    box-shadow: 0 0 24px var(--primary);
+    border-color: var(--light);
+  }
+  
+  /* ===========================
+     INTERNSHIP
+  =========================== */
+  .intern-card {
+    background: linear-gradient(135deg, #3c096c80, #240046bb);
+    padding: 35px;
+    border-radius: 20px;
+    margin-top: 20px;
+    transition: 0.5s;
+    border: 1px solid #9d4edd99;
+    box-shadow: 0 0 20px rgba(157, 78, 221, 0.3);
+  }
+  
+  .intern-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 0 30px var(--secondary);
+  }
+  
+  .intern-card h4 {
+    color: var(--primary);
+    margin: 12px 0 15px;
+  }
+  
+  .intern-card ul {
+    list-style: none;
+  }
+  
+  .intern-card ul li {
+    margin: 10px 0;
+    position: relative;
+    padding-left: 25px;
+  }
+  
+  .intern-card ul li::before {
+    content: "✦";
+    position: absolute;
+    left: 0;
+    color: var(--light);
+    font-size: 1.2rem;
+  }
+  
+  /* ===========================
+     CERTIFICATIONS
+  =========================== */
+  .certifications {
+    display: grid;
+    gap: 25px;
+  }
+  
+  .cert-card {
+    background: linear-gradient(135deg, #240046, #3c096c);
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid var(--secondary);
+    box-shadow: 0 0 18px rgba(157, 78, 221, 0.5);
+    transition: 0.5s;
+  }
+  
+  .cert-card:hover {
+    transform: translateY(-8px) scale(1.05);
+    box-shadow: 0 0 35px var(--primary);
+    border-color: var(--light);
+  }
+  
+  .cert-card h3 {
+    color: var(--light);
+  }
+  
+  .cert-card p {
+    color: #cdb4ff;
+  }
+  
+  /* ===========================
+     CONTACT SECTION
+  =========================== */
+  .contact {
+    text-align: left;
+    padding: 80px 10%;
+    background: rgba(20, 0, 35, 0.7);
+    backdrop-filter: blur(8px);
+    border-top: 1px solid var(--secondary);
+  }
+  
+  .contact-box p {
+    font-size: 1.2rem;
+    margin: 12px 0;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    color: #e0e0ff;
+  }
+  
+  .contact-box i {
+    font-size: 23px;
+    color: var(--primary);
+    text-shadow: 0 0 12px var(--primary);
+    transition: 0.3s;
+  }
+  
+  .contact-box p:hover i {
+    transform: scale(1.3);
+  }
+  
+  /* ===========================
+     FOOTER
+  =========================== */
+  footer {
+    padding: 22px;
+    text-align: center;
+    background: black;
+    color: gray;
+    border-top: 1px solid rgba(157, 78, 221, 0.3);
+  }
+  
+  /* ===========================
+     ANIMATIONS
+  =========================== */
+  .floating {
+    animation: float 3s ease-in-out infinite;
+  }
+  
+  @keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+    100% { transform: translateY(0); }
+  }
+  
+  /* Scroll Reveal */
+  .reveal {
+    opacity: 0;
+    transform: translateY(60px);
+    transition: 1s ease;
+  }
+  
+  .reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
